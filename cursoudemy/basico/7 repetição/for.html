@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+  <script>
+  
+  function increment(){
+    for (let i = 0; i <= 5; i++){
+      console.log(i)
+    }
+  }
+  
+  function decrement(){
+    for (let i = 5; i >= 0; i--){
+      console.log(i)
+    }
+  }
+  
+  function incrementPlus(){
+    for (let i = 0; i <= 100; i += 10){
+      console.log(i)
+    }
+  }
+  
+  // "Mesma" coisa com o decrement
+  
+  function oddEven(){
+    for (let i = 0; i <= 10; i++){
+      const even = i % 2 == 0 ? "even" : "odd"
+      
+      console.log(i, even)
+    }
+  }
+  
+  oddEven()
+  
+  </script>
+</html>

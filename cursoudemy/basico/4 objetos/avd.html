@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  <script>
+    // Atribuição via desestruturação (objeto)
+    
+    let pessoa1 = {
+      nome: "João",
+      sobrenome: "Souza",
+      idade: 18,
+      endereco: {
+        rua: "Avenida manoel gomes",
+        numero: 123,
+      }
+    }
+    
+    let {nome, endereco: {
+      rua, numero
+    },
+    
+  ...rest
+  
+    } = pessoa1
+    // Se tiver um objeto dentro do objeto você vai precisar pegar eles fazendo o que eu fiz ali, depois de pegar eles o "endereco""variavel" não vai existir, apenas o "rua" e "numero"
+    
+    // Criei uma variavel com o nome nm, pra não ser o padrão "nome", basta utilizar ":" na frente
+    console.log(nome, rua, numero, rest)
+  </script>
+</body>
+
+</html>
